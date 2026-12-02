@@ -51,8 +51,13 @@
     },
     "sevilla": {
       "cebada": {
-        "precio": 232.0,
+        "precio": 237.0,
         "anterior": 232.0,
+        "variacion": 5.0
+      },
+      "trigo": {
+        "precio": 244.0,
+        "anterior": 244.0,
         "variacion": 0.0
       }
     }
