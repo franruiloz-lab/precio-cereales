@@ -26,6 +26,40 @@
         "anterior": 226.0,
         "variacion": 0.0
       }
+    },
+    "toledo": {
+      "cebada": {
+        "precio": 229.0,
+        "anterior": 229.0,
+        "variacion": 0.0
+      },
+      "trigo": {
+        "precio": 241.0,
+        "anterior": 241.0,
+        "variacion": 0.0
+      },
+      "triticale": {
+        "precio": 233.0,
+        "anterior": 233.0,
+        "variacion": 0.0
+      },
+      "centeno": {
+        "precio": 217.0,
+        "anterior": 217.0,
+        "variacion": 0.0
+      }
+    },
+    "sevilla": {
+      "trigo": {
+        "precio": 244.0,
+        "anterior": 244.0,
+        "variacion": 0.0
+      },
+      "cebada": {
+        "precio": 237.0,
+        "anterior": 237.0,
+        "variacion": 0.0
+      }
     }
   }
 }
