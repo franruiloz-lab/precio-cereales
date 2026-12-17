@@ -29,14 +29,14 @@
     },
     "barcelona": {
       "cebada": {
-        "precio": 259.0,
+        "precio": 268.0,
         "anterior": 259.0,
-        "variacion": 0.0
+        "variacion": 9.0
       },
       "colza": {
-        "precio": 330.0,
+        "precio": 347.0,
         "anterior": 330.0,
-        "variacion": 0.0
+        "variacion": 17.0
       },
       "girasol": {
         "precio": 335.0,
@@ -44,8 +44,13 @@
         "variacion": 0.0
       },
       "maiz": {
-        "precio": 226.0,
+        "precio": 242.0,
         "anterior": 226.0,
+        "variacion": 16.0
+      },
+      "centeno": {
+        "precio": 236.0,
+        "anterior": 236.0,
         "variacion": 0.0
       }
     },
