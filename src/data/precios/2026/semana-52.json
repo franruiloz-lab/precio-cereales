@@ -1,0 +1,65 @@
+{
+  "semana": 52,
+  "anio": 2026,
+  "campania": "2026-2027",
+  "fechaInicio": "2026-12-21",
+  "fechaFin": "2026-12-25",
+  "precios": {
+    "toledo": {
+      "cebada": {
+        "precio": 229.0,
+        "anterior": 229.0,
+        "variacion": 0.0
+      },
+      "trigo": {
+        "precio": 241.0,
+        "anterior": 241.0,
+        "variacion": 0.0
+      },
+      "triticale": {
+        "precio": 233.0,
+        "anterior": 233.0,
+        "variacion": 0.0
+      },
+      "centeno": {
+        "precio": 217.0,
+        "anterior": 217.0,
+        "variacion": 0.0
+      }
+    },
+    "barcelona": {
+      "cebada": {
+        "precio": 268.0,
+        "anterior": 268.0,
+        "variacion": 0.0
+      },
+      "centeno": {
+        "precio": 236.0,
+        "anterior": 236.0,
+        "variacion": 0.0
+      },
+      "colza": {
+        "precio": 347.0,
+        "anterior": 347.0,
+        "variacion": 0.0
+      },
+      "girasol": {
+        "precio": 335.0,
+        "anterior": 335.0,
+        "variacion": 0.0
+      },
+      "maiz": {
+        "precio": 242.0,
+        "anterior": 242.0,
+        "variacion": 0.0
+      }
+    },
+    "sevilla": {
+      "cebada": {
+        "precio": 239.0,
+        "anterior": 239.0,
+        "variacion": 0.0
+      }
+    }
+  }
+}
